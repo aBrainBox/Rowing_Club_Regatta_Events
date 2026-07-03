@@ -246,6 +246,17 @@ img, svg { max-width: 100%; height: auto; display: block; }
 .typewriter-text { color: var(--color-accent); border-right: 2px solid var(--color-accent); padding-right: 4px; animation: blink 1s step-end infinite; }
 @keyframes blink { 50% { border-color: transparent; } }
 .hero-actions { display: flex; gap: 16px; justify-content: center; }
+@media (max-width: 767px) {
+  .hero-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  .hero-actions .btn {
+    width: 100%;
+    max-width: 280px;
+    box-sizing: border-box;
+  }
+}
 .hero-index .btn-ghost {
   color: #FFFFFF !important;
   border-color: #FFFFFF !important;

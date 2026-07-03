@@ -13,6 +13,87 @@
   <link rel="icon" type="image/svg+xml" href="assets/images/riverpulse_favicon.svg">
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/rtl.css">
+  <style>
+    .scroller-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 100%;
+    }
+
+    .scroller-container {
+      scrollbar-width: none; /* Firefox */
+      -ms-overflow-style: none; /* IE/Edge */
+    }
+
+    .scroller-container::-webkit-scrollbar {
+      display: none; /* Chrome, Safari, Opera */
+    }
+
+    .scroller-arrow {
+      position: absolute;
+      top: calc(50% - 12px); /* Shift up to align with visual center of cards */
+      transform: translateY(-50%);
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-color);
+      color: var(--color-primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      transition: all var(--transition-fast);
+      font-size: 20px;
+    }
+
+    .scroller-arrow:hover {
+      background: var(--color-primary);
+      color: #FFF;
+      border-color: var(--color-primary);
+    }
+
+    .prev-arrow {
+      left: -24px;
+    }
+
+    .next-arrow {
+      right: -24px;
+    }
+
+    /* RTL Support */
+    html[dir="rtl"] .prev-arrow {
+      left: auto;
+      right: -24px;
+      transform: translateY(-50%) scaleX(-1);
+    }
+
+    html[dir="rtl"] .next-arrow {
+      right: auto;
+      left: -24px;
+      transform: translateY(-50%) scaleX(-1);
+    }
+
+    @media (max-width: 1024px) {
+      .prev-arrow {
+        left: -8px;
+      }
+      .next-arrow {
+        right: -8px;
+      }
+      html[dir="rtl"] .prev-arrow {
+        right: -8px;
+        left: auto;
+      }
+      html[dir="rtl"] .next-arrow {
+        left: -8px;
+        right: auto;
+      }
+    }
+  </style>
 </head>
 
 <body>
@@ -116,62 +197,95 @@
           <h2>Our Services</h2>
           <p class="lead">Everything you need to enjoy the river.</p>
         </div>
-        <div class="scroller-container animate-slide-up delay-100"
-          style="display: flex; gap: 24px; overflow-x: auto; padding-bottom: 24px; scroll-snap-type: x mandatory;">
+        <div class="scroller-wrapper">
+          <!-- Left Arrow -->
+          <button class="scroller-arrow prev-arrow" aria-label="Previous service"><i class="ph ph-caret-left"></i></button>
 
-          <div class="card"
-            style="min-width: 320px; scroll-snap-align: start; padding: 0; overflow: hidden; align-items: stretch; text-align: center;">
-            <img src="assets/images/scroll-boat-hire.jpg" alt="Boat Hire"
-              style="width: 100%; height: 200px; object-fit: cover; flex-shrink: 0;">
-            <div
-              style="padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; flex-grow: 1;">
-              <i class="ph ph-boat card-icon" style="margin-bottom: 0;"></i>
-              <h3 style="text-align: center; margin-bottom: 0;">Boat Hire</h3>
-              <p style="flex-grow: 1; text-align: center;">Access our premium fleet.</p>
-              <a href="services.html" class="btn btn-ghost">Learn More</a>
+          <div class="scroller-container animate-slide-up delay-100" id="servicesScroller"
+            style="display: flex; gap: 24px; overflow-x: auto; padding-bottom: 24px; scroll-snap-type: x mandatory;">
+
+            <div class="card"
+              style="min-width: 320px; scroll-snap-align: start; padding: 0; overflow: hidden; align-items: stretch; text-align: center;">
+              <img src="assets/images/scroll-boat-hire.jpg" alt="Boat Hire"
+                style="width: 100%; height: 200px; object-fit: cover; flex-shrink: 0;">
+              <div
+                style="padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; flex-grow: 1;">
+                <i class="ph ph-boat card-icon" style="margin-bottom: 0;"></i>
+                <h3 style="text-align: center; margin-bottom: 0;">Boat Hire</h3>
+                <p style="flex-grow: 1; text-align: center;">Access our premium fleet.</p>
+                <a href="services.html" class="btn btn-ghost">Learn More</a>
+              </div>
             </div>
+
+            <div class="card"
+              style="min-width: 320px; scroll-snap-align: start; padding: 0; overflow: hidden; align-items: stretch; text-align: center;">
+              <img src="assets/images/scroll-learn-to-row.jpg" alt="Learn to Row"
+                style="width: 100%; height: 200px; object-fit: cover; flex-shrink: 0;">
+              <div
+                style="padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; flex-grow: 1;">
+                <i class="ph ph-student card-icon" style="margin-bottom: 0;"></i>
+                <h3 style="text-align: center; margin-bottom: 0;">Learn-to-Row</h3>
+                <p style="flex-grow: 1; text-align: center;">Programs for all skill levels.</p>
+                <a href="programs.html" class="btn btn-ghost">Learn More</a>
+              </div>
+            </div>
+
+            <div class="card"
+              style="min-width: 320px; scroll-snap-align: start; padding: 0; overflow: hidden; align-items: stretch; text-align: center;">
+              <img src="assets/images/scroll-regattas.jpg" alt="Regatta Events"
+                style="width: 100%; height: 200px; object-fit: cover; flex-shrink: 0;">
+              <div
+                style="padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; flex-grow: 1;">
+                <i class="ph ph-flag-checkered card-icon" style="margin-bottom: 0;"></i>
+                <h3 style="text-align: center; margin-bottom: 0;">Regatta Events</h3>
+                <p style="flex-grow: 1; text-align: center;">Join the excitement of race day.</p>
+                <a href="regattas.html" class="btn btn-ghost">Learn More</a>
+              </div>
+            </div>
+
+            <div class="card"
+              style="min-width: 320px; scroll-snap-align: start; padding: 0; overflow: hidden; align-items: stretch; text-align: center;">
+              <img src="assets/images/scroll-membership.jpg" alt="Club Membership"
+                style="width: 100%; height: 200px; object-fit: cover; flex-shrink: 0;">
+              <div
+                style="padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; flex-grow: 1;">
+                <i class="ph ph-users card-icon" style="margin-bottom: 0;"></i>
+                <h3 style="text-align: center; margin-bottom: 0;">Membership</h3>
+                <p style="flex-grow: 1; text-align: center;">Become part of our family.</p>
+                <a href="contact.html" class="btn btn-ghost">Learn More</a>
+              </div>
+            </div>
+
           </div>
 
-          <div class="card"
-            style="min-width: 320px; scroll-snap-align: start; padding: 0; overflow: hidden; align-items: stretch; text-align: center;">
-            <img src="assets/images/scroll-learn-to-row.jpg" alt="Learn to Row"
-              style="width: 100%; height: 200px; object-fit: cover; flex-shrink: 0;">
-            <div
-              style="padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; flex-grow: 1;">
-              <i class="ph ph-student card-icon" style="margin-bottom: 0;"></i>
-              <h3 style="text-align: center; margin-bottom: 0;">Learn-to-Row</h3>
-              <p style="flex-grow: 1; text-align: center;">Programs for all skill levels.</p>
-              <a href="programs.html" class="btn btn-ghost">Learn More</a>
-            </div>
-          </div>
-
-          <div class="card"
-            style="min-width: 320px; scroll-snap-align: start; padding: 0; overflow: hidden; align-items: stretch; text-align: center;">
-            <img src="assets/images/scroll-regattas.jpg" alt="Regatta Events"
-              style="width: 100%; height: 200px; object-fit: cover; flex-shrink: 0;">
-            <div
-              style="padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; flex-grow: 1;">
-              <i class="ph ph-flag-checkered card-icon" style="margin-bottom: 0;"></i>
-              <h3 style="text-align: center; margin-bottom: 0;">Regatta Events</h3>
-              <p style="flex-grow: 1; text-align: center;">Join the excitement of race day.</p>
-              <a href="regattas.html" class="btn btn-ghost">Learn More</a>
-            </div>
-          </div>
-
-          <div class="card"
-            style="min-width: 320px; scroll-snap-align: start; padding: 0; overflow: hidden; align-items: stretch; text-align: center;">
-            <img src="assets/images/scroll-membership.jpg" alt="Club Membership"
-              style="width: 100%; height: 200px; object-fit: cover; flex-shrink: 0;">
-            <div
-              style="padding: 24px; display: flex; flex-direction: column; align-items: center; gap: 12px; flex-grow: 1;">
-              <i class="ph ph-users card-icon" style="margin-bottom: 0;"></i>
-              <h3 style="text-align: center; margin-bottom: 0;">Membership</h3>
-              <p style="flex-grow: 1; text-align: center;">Become part of our family.</p>
-              <a href="contact.html" class="btn btn-ghost">Learn More</a>
-            </div>
-          </div>
-
+          <!-- Right Arrow -->
+          <button class="scroller-arrow next-arrow" aria-label="Next service"><i class="ph ph-caret-right"></i></button>
         </div>
+
+        <script>
+          document.addEventListener('DOMContentLoaded', () => {
+            const scroller = document.getElementById('servicesScroller');
+            const prevBtn = document.querySelector('.prev-arrow');
+            const nextBtn = document.querySelector('.next-arrow');
+
+            if (scroller && prevBtn && nextBtn) {
+              const getScrollAmount = () => {
+                const firstCard = scroller.querySelector('.card');
+                return firstCard ? firstCard.clientWidth + 24 : 344;
+              };
+
+              prevBtn.addEventListener('click', () => {
+                const direction = document.documentElement.getAttribute('dir') === 'rtl' ? 1 : -1;
+                scroller.scrollBy({ left: getScrollAmount() * direction, behavior: 'smooth' });
+              });
+
+              nextBtn.addEventListener('click', () => {
+                const direction = document.documentElement.getAttribute('dir') === 'rtl' ? -1 : 1;
+                scroller.scrollBy({ left: getScrollAmount() * direction, behavior: 'smooth' });
+              });
+            }
+          });
+        </script>
       </div>
     </section>
     <!-- REGATTA CALENDAR PREVIEW (Timeline Style) -->
