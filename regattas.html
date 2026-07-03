@@ -153,6 +153,22 @@
     html[dir="rtl"] .past-content td {
       text-align: right;
     }
+
+    #regattaGrid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media (max-width: 1439px) {
+      #regattaGrid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 767px) {
+      #regattaGrid {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 
@@ -207,7 +223,7 @@
   <main>
     <!-- PAGE HERO -->
     <section class="page-hero section text-center"
-      style="background-image: linear-gradient(rgba(10,10,10,0.65), rgba(10,10,10,0.65)), url('assets/images/regatta-autumn-heads.jpg');">
+      style="background-image: linear-gradient(rgba(10,10,10,0.65), rgba(10,10,10,0.65)), url('assets/images/rhero.jpg');">
       <div class="container animate-slide-up">
         <h1>Race the River — Regatta Season 2025</h1>
         <p class="lead">Join the excitement. Browse upcoming events, filter by category, and register your crew.</p>

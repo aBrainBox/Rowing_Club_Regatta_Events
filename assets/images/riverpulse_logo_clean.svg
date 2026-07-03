@@ -1,30 +1,28 @@
-<svg width="100%" viewBox="0 0 680 180" role="img" xmlns="http://www.w3.org/2000/svg" style="">
-  <title style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">RiverPulse Logo</title>
-  <desc style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">RiverPulse rowing club logo — wave and oar icon beside the wordmark in a single color.</desc>
+<svg viewBox="0 0 220 60" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="RiverPulse logo">
+  <g fill="none" stroke="#1A6BA8" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Oar shaft -->
+    <line x1="10" y1="46" x2="34" y2="14" stroke-width="4"/>
 
-  
+    <!-- Oar blade (elongated ellipse aligned to shaft angle) -->
+    <ellipse cx="36.5" cy="10.5" rx="3.6" ry="8.5"
+             transform="rotate(-53 36.5 10.5)"
+             fill="#1A6BA8" stroke="none"/>
 
-  
-  <g transform="translate(80, 18)" style="fill:rgb(0, 0, 0);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto">
+    <!-- Waves -->
+    <path d="M4 40 Q10 36 16 40 T28 40 T40 40 T52 40" stroke-width="2.6"/>
+    <path d="M2 46 Q9 41 16 46 T30 46 T44 46 T52 46" stroke-width="2.6" opacity="0.7"/>
+    <path d="M4 52 Q11 48 18 52 T32 52 T46 52" stroke-width="2.2" opacity="0.45"/>
 
-    
-    <rect x="64" y="6" width="9" height="108" rx="4.5" transform="rotate(-30, 68, 60)" style="fill:rgb(42, 127, 191);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
-
-    
-    <ellipse cx="90" cy="18" rx="17" ry="9" transform="rotate(-30, 90, 18)" style="fill:rgb(42, 127, 191);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
-
-    
-    <path d="M0 100 C14 84,30 84,44 100 C58 116,74 116,88 100 C102 84,118 84,132 100 L132 126 L0 126 Z" style="fill:rgb(42, 127, 191);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
-
-    
-    <path opacity="0.4" d="M6 122 C18 108,32 108,44 122 C56 136,70 136,82 122 C94 108,108 108,120 122 L120 142 L6 142 Z" style="fill:rgb(42, 127, 191);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.4;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
-
+    <!-- Pulse dot trail -->
+    <circle cx="41" cy="34" r="2.6" fill="#1A6BA8" stroke="none"/>
+    <circle cx="46" cy="30" r="1.9" fill="#1A6BA8" stroke="none"/>
+    <circle cx="50" cy="26.5" r="1.2" fill="#1A6BA8" stroke="none"/>
   </g>
 
-  
-  <rect x="248" y="30" width="1.5" height="118" rx="1" opacity="0.2" style="fill:rgb(42, 127, 191);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:0.2;font-family:&quot;Anthropic Sans&quot;, -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, sans-serif;font-size:16px;font-weight:400;text-anchor:start;dominant-baseline:auto"/>
+  <!-- Divider -->
+  <line x1="62" y1="12" x2="62" y2="52" stroke="#1A6BA8" stroke-width="1.5" opacity="0.35"/>
 
-  
-  <text x="268" y="110" font-size="72" style="fill:rgb(42, 127, 191);stroke:none;color:rgb(0, 0, 0);stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;opacity:1;font-family:Syne, &quot;Arial Black&quot;, sans-serif;font-size:72px;font-weight:700;text-anchor:start;dominant-baseline:auto">RiverPulse</text>
-
+  <!-- Wordmark -->
+  <text x="74" y="46" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+        font-size="26" font-weight="700" letter-spacing="0.2" fill="#1A6BA8">RiverPulse</text>
 </svg>
